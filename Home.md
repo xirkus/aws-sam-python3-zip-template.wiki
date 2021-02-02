@@ -13,4 +13,4 @@ AWS SAM facilitates local development/testing of Lambda functions prior to deplo
 
 1. Create directory for the Lambda function.
 2. Run `sam init`. Choose the `2 - Custom Template Location`
-3. Specify the repo URL: `gh:xirkus/aws-sam-python3-template` or `https://github.com/xirkus/aws-sam-python3-template`
+3. Specify the repo URL: `gh:xirkus/aws-sam-python3-zip-template` or `https://github.com/xirkus/aws-sam-python3-zip-template`
